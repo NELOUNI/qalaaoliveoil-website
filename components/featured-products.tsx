@@ -16,7 +16,7 @@ const featuredProducts = [
     name: "Linfa 250 ml",
     nameAr: "لينفا ٢٥٠ مل",
     nameFr: "Linfa 250 ml",
-    price: 45,
+    price: 30,
     volume: "250ml",
     image: "/images/products/QALAA-LINFA-OVAL-250ml.png",
     region: "Sousse",
@@ -28,7 +28,7 @@ const featuredProducts = [
     name: "Linfa 500 ml",
     nameAr: "لينفا ٥٠٠ مل",
     nameFr: "Linfa 500 ml",
-    price: 89.99,
+    price: 55,
     volume: "500ml",
     image: "/QALAA%20LINFA.jpeg",
     region: "Sousse",
@@ -40,7 +40,7 @@ const featuredProducts = [
     name: "Quadra 500 ml",
     nameAr: "كوادرا ٥٠٠ مل",
     nameFr: "Quadra 500 ml",
-    price: 89.99,
+    price: 55,
     volume: "500ml",
     image: "/QALAA%20Natura%20Quadra.jpeg",
     region: "Sousse",
@@ -101,10 +101,7 @@ export function FeaturedProducts() {
                       </p>
                     </AlignedCardTitleSlot>
 
-                    <div className="mt-auto flex items-center justify-between">
-                      <div className="text-2xl font-bold text-[var(--antique-gold)] font-numeric latin-numerals" lang="en" dir="ltr">
-                        ${product.price}
-                      </div>
+                    <div className="mt-auto flex items-center justify-end">
                       <span className="inline-flex h-9 shrink-0 items-center justify-center rounded-md bg-[var(--antique-gold)] px-3 text-sm font-medium text-[var(--matte-black)]">
                         {knowMore}
                       </span>
