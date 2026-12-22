@@ -7,6 +7,7 @@ import { ProductImageGallery } from "@/components/product-image-gallery"
 import { LabCertification } from "@/components/lab-certification"
 import { ProductDescriptionWithTooltips } from "@/components/product-description-with-tooltips"
 import { pickLocalizedString } from "@/lib/i18n/pick-locale"
+import { ProductPurchase } from "@/components/product-purchase"
 
 interface Product {
   id: string
@@ -27,6 +28,7 @@ interface Product {
   acidity_level: number
   image_url?: string
   gallery?: string[]
+  sku?: string
 }
 
 interface ProductDetailContentProps {
@@ -69,6 +71,7 @@ export function ProductDetailContent({ product }: ProductDetailContentProps) {
                 <span className="latin-numerals" lang="en" dir="ltr">${product.price}</span>
                 <span className="text-lg font-normal text-[var(--antique-gold)]/80 ml-2">{t("product.per-bottle")}</span>
               </div>
+              {product.sku ? <ProductPurchase sku={product.sku} label={name} /> : null}
             </div>
 
             {/* Origin Story */}

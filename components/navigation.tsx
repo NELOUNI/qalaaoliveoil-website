@@ -5,12 +5,14 @@ import Link from "next/link"
 import Image from "next/image"
 import { useLanguage } from "./language-provider"
 import { Button } from "@/components/ui/button"
-import { Menu, X, Globe } from "lucide-react"
+import { Menu, X, Globe, ShoppingCart } from "lucide-react"
+import { useCart } from "@/components/cart/cart-provider"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 // import { AuthButton } from "./auth-button"
 
 export function Navigation() {
   const { language, setLanguage, t } = useLanguage()
+  const { itemCount, openDrawer } = useCart()
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
   return (
@@ -105,16 +107,21 @@ export function Navigation() {
               </DropdownMenuContent>
             </DropdownMenu>
 
-            {/* Future Cart Button - Currently Hidden */}
-            {/* 
-            <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-primary relative">
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={openDrawer}
+              aria-label={t("nav.cart")}
+              className="relative text-muted-foreground hover:text-primary hover:!bg-[var(--antique-gold)]/10"
+            >
               <ShoppingCart className="w-4 h-4" />
               <span className="ml-1 hidden sm:inline text-sm">{t("nav.cart")}</span>
-              <span className="absolute -top-1 -right-1 bg-primary text-primary-foreground text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold">
-                0
-              </span>
+              {itemCount > 0 && (
+                <span className="absolute -top-1 ltr:-right-1 rtl:-left-1 bg-[var(--antique-gold)] text-[var(--matte-black)] text-xs rounded-full min-w-5 h-5 px-1 flex items-center justify-center font-bold">
+                  {itemCount}
+                </span>
+              )}
             </Button>
-            */}
 
             {/* Mobile Menu Toggle */}
             <Button

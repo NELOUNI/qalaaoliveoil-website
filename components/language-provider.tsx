@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, useEffect, type ReactNode } from "react"
+import { checkoutAr, checkoutEn, checkoutFr } from "@/lib/i18n/checkout-strings"
 import { frStrings } from "@/lib/i18n/strings-fr"
 
 export type Language = "en" | "ar" | "fr"
@@ -13,6 +14,7 @@ interface LanguageContextType {
 
 const translations = {
   en: {
+    ...checkoutEn,
     // Navigation
     "nav.our-olive-oil": "Our Olive Oil",
     "nav.our-locations": "Our Locations",
@@ -193,6 +195,7 @@ const translations = {
     "product.no-products-hint": "Try adjusting your filters or search terms.",
   },
   ar: {
+    ...checkoutAr,
     // Navigation
     "nav.our-olive-oil": "زيوت الزيتون لدينا",
     "nav.our-locations": "مواقعنا",
@@ -369,7 +372,7 @@ const translations = {
     "product.no-products": "لا توجد منتجات",
     "product.no-products-hint": "حاول تعديل الفلاتر أو مصطلحات البحث.",
   },
-  fr: { ...frStrings },
+  fr: { ...frStrings, ...checkoutFr },
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined)

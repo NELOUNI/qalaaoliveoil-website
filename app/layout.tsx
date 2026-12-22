@@ -6,6 +6,9 @@ import { Analytics } from "@vercel/analytics/next"
 import { Navigation } from "@/components/navigation"
 import { LanguageProvider } from "@/components/language-provider"
 import { GtmPageView } from "@/components/gtm-page-view"
+import { CartProvider } from "@/components/cart/cart-provider"
+import { CartDrawer } from "@/components/cart/cart-drawer"
+import { Toaster } from "@/components/ui/sonner"
 import "./globals.css"
 import { Suspense } from "react"
 
@@ -128,9 +131,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </noscript>
         <Suspense fallback={<div className="flex items-center justify-center min-h-screen">Loading...</div>}>
           <LanguageProvider>
-            <GtmPageView />
-            <Navigation />
-            <main className="min-h-screen pt-4">{children}</main>
+            <CartProvider>
+              <GtmPageView />
+              <Navigation />
+              <main className="min-h-screen pt-4">{children}</main>
+              <CartDrawer />
+              <Toaster />
+            </CartProvider>
           </LanguageProvider>
         </Suspense>
         <Analytics />
