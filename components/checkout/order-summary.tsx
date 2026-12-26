@@ -89,7 +89,7 @@ export function OrderSummary({ cart }: OrderSummaryProps) {
 
       <p className="mt-4 text-center text-xs text-[var(--antique-gold)]/50">
         <Link href="/privacy" className="underline hover:text-[var(--antique-gold)]">
-          {t("footer.privacy")}
+          {t("footer.privacy-policy")}
         </Link>
         {" · "}
         <Link href="/terms" className="underline hover:text-[var(--antique-gold)]">

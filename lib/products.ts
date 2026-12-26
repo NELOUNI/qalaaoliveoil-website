@@ -16,7 +16,7 @@ const SHARED_TASTING_FR = ["Herbe fraîche", "Souple et équilibré", "Finale po
 export const products = [
   {
     id: "3",
-    sku: "QALAA-LINFA-OVAL-250ML",
+    sku: "qalaa-linfa-250ml",
     name_en: "Linfa 250 ml",
     name_ar: "لينفا ٢٥٠ مل",
     name_fr: "Linfa 250 ml",
@@ -45,7 +45,7 @@ export const products = [
   },
   {
     id: "1",
-    sku: "QALAA-LINFA-OVAL-500ML",
+    sku: "Qalaa500-Linfa",
     name_en: "Linfa 500 ml",
     name_ar: "لينفا ٥٠٠ مل",
     name_fr: "Linfa 500 ml",
@@ -74,7 +74,7 @@ export const products = [
   },
   {
     id: "2",
-    sku: "QALAA-QUADRA-SQUARE-500ML",
+    sku: "Qalaa500-Quadra",
     name_en: "Quadra 500 ml",
     name_ar: "كوادرا ٥٠٠ مل",
     name_fr: "Quadra 500 ml",

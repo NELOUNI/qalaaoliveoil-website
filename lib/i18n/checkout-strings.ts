@@ -104,6 +104,8 @@ export const checkoutEn = {
     "checkout.invalid-email": "Please enter a valid email address",
     "checkout.in-cart": "In your cart",
     "checkout.qty-short": "Qty",
+    "trust.encrypted": "SSL encrypted checkout",
+    "trust.secure-payment": "Secure payment",
 
     // Order confirmation
     "confirmation.title": "Thank you for your order",
@@ -226,6 +228,8 @@ export const checkoutAr = {
     "checkout.invalid-email": "يرجى إدخال بريد إلكتروني صحيح",
     "checkout.in-cart": "في سلتك",
     "checkout.qty-short": "الكمية",
+    "trust.encrypted": "دفع مشفّر بـ SSL",
+    "trust.secure-payment": "دفع آمن",
 
     // Order confirmation
     "confirmation.title": "شكراً لطلبك",
@@ -349,6 +353,8 @@ export const checkoutFr = {
     "checkout.invalid-email": "Veuillez saisir une adresse e-mail valide",
     "checkout.in-cart": "Dans votre panier",
     "checkout.qty-short": "Qté",
+    "trust.encrypted": "Paiement chiffré SSL",
+    "trust.secure-payment": "Paiement sécurisé",
     "confirmation.title": "Merci pour votre commande",
     "confirmation.subtitle": "Votre commande a bien été enregistrée.",
     "confirmation.order-number": "Numéro de commande",
